@@ -69,6 +69,7 @@
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/11/20261104_3-1793836465067.mp3?vod_id=C0000010545&podcast_id=P0000004911",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/11/20261111_3-1794442031037.mp3?vod_id=C0000010545&podcast_id=P0000004925",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/11/20261125_3-1795654038905.mp3?vod_id=C0000010545&podcast_id=P0000004956",
+  "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261202_3-1796342065813.mp3?vod_id=C0000010545&podcast_id=P0000004971",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid021qMysPEwqbmgz1UZfqc5w8vycqEYUQ1kBwT2mVN8ZikeURSwuXBjZ662FU1YTd3Ml",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid029G5iRtEsFix21ZRzthLsrXUhGrecXfsK6eodsXBgAmrF3qiDR2rHSbCSjHycXKVzl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid02GdrbhZLaUqoE4JaEEdbLvbLMUyrAxVD7MCMXnjNhvfmtgrq8BbQjmrTEHo1pbA7Cl",
@@ -89,6 +90,7 @@
   "link:yt:1tWvxrLYoTo",
   "link:yt:2--_VGR9VWM",
   "link:yt:2Rmh8ZE6IOE",
+  "link:yt:3oilRyYfSYw",
   "link:yt:47fPsTJA8pM",
   "link:yt:4YPraauI4bQ",
   "link:yt:4hk17IXfqeY",
@@ -150,6 +152,7 @@
   "manual:facebook:10245551097374510",
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
   "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
+  "manual:yt:3oilRyYfSYw",
   "news:대통령은SNS를끄고피해자의책을읽으시라",
   "news:대화나누는정용환장혜영공소청장직무대리포",
   "news:박원순은아이디어맨칭찬에장혜영성폭력가해",
@@ -195,6 +198,7 @@
   "show:cpbc:2026-11-04",
   "show:cpbc:2026-11-11",
   "show:cpbc:2026-11-25",
+  "show:cpbc:2026-12-02",
   "show:hk:2026-10-08",
   "show:hk:2026-10-09",
   "show:hk:2026-11-05",
@@ -1442,6 +1446,26 @@
    "date": "2026-12-03T20:01:41+09:00",
    "key": "show:sbs:2026-12-03",
    "mid": 178
+  },
+  {
+   "at": "2026-12-04T11:17:00.536595+09:00",
+   "kind": "video",
+   "label": "모두의 결혼 유튜브",
+   "title": "국제 혼인평등 컨퍼런스 | 동성혼 법제화와 정치의 역할",
+   "link": "https://youtu.be/3oilRyYfSYw",
+   "date": null,
+   "key": "manual:yt:3oilRyYfSYw",
+   "mid": 179
+  },
+  {
+   "at": "2026-12-04T11:17:04.263890+09:00",
+   "kind": "show",
+   "label": "cpbc 김준일의 시사천국",
+   "title": "12/2(수) [문성호·장혜영·김수민] 유시민, '동물농장' 비유…권력투쟁 번진 민주당 내홍",
+   "link": "https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261202_3-1796342065813.mp3?vod_id=C0000010545&podcast_id=P0000004971",
+   "date": "2026-12-02T08:54:26+09:00",
+   "key": "show:cpbc:2026-12-02",
+   "mid": 180
   }
  ],
  "tg_offset": 307482628,
@@ -1460,7 +1484,8 @@
   "manual:facebook:10245004593592257",
   "manual:facebook:10245551097374510",
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
-  "manual:https://www.instagram.com/p/Dd_HRL4Cayb/"
+  "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
+  "manual:yt:3oilRyYfSYw"
  ],
  "deleted": [
   {
