@@ -127,8 +127,10 @@
   "link:yt:eBGAzdpDkbU",
   "link:yt:fmbdXgg9Zas",
   "link:yt:hYcX8SnKO5o",
+  "link:yt:hp2r6f5Z6sw",
   "link:yt:jQ-YN2Oh0g0",
   "link:yt:kMnaPQbA9c4",
+  "link:yt:lB0Jbm-nAiY",
   "link:yt:lXm0TntKWzg",
   "link:yt:mjsgBuLNs7Y",
   "link:yt:o9VlY9T0h3U",
@@ -263,7 +265,9 @@
   "video:yt:eBGAzdpDkbU",
   "video:yt:fmbdXgg9Zas",
   "video:yt:go9T8OW0wvU",
+  "video:yt:hp2r6f5Z6sw",
   "video:yt:kMnaPQbA9c4",
+  "video:yt:lB0Jbm-nAiY",
   "video:yt:mjsgBuLNs7Y",
   "video:yt:o9VlY9T0h3U",
   "video:yt:oPFBeo-coVk",
@@ -335,16 +339,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-09T15:21:45.324587+09:00",
-   "kind": "show",
-   "label": "한국일보 이슈전파사",
-   "title": "'선택적' 조희대 대법원장, 막말 대행진 중인 김태규 국민의힘 의원, 추미애 또 \"김지용=친윤\" 주장 ㅣ 이슈전파사 이슈안테나 핫클립 모아보기(10월 6일~10월 8일)",
-   "link": "https://www.youtube.com/watch?v=jQ-YN2Oh0g0",
-   "date": "2026-10-09T15:00:01+09:00",
-   "key": "show:hk:2026-10-09",
-   "mid": 81
-  },
   {
    "at": "2026-10-10T10:13:50.935952+09:00",
    "kind": "video",
@@ -1244,6 +1238,26 @@
    "date": "2026-12-04T19:23:00+09:00",
    "key": "news:신체침해강요국회와정부책임이더크다",
    "mid": 184
+  },
+  {
+   "at": "2026-12-09T00:11:45.157091+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "망한 것 같아도 침착하게 되돌아보는 COP31 [한국어CC] 빅토크",
+   "link": "https://www.youtube.com/watch?v=hp2r6f5Z6sw",
+   "date": "2026-12-08T14:02:13+09:00",
+   "key": "video:yt:hp2r6f5Z6sw",
+   "mid": 187
+  },
+  {
+   "at": "2026-12-09T00:11:50.083966+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "5000명 사망자 인정된 네팔 대홍수, 받은 복구비는 고작 0.4%",
+   "link": "https://www.youtube.com/watch?v=lB0Jbm-nAiY",
+   "date": "2026-12-09T00:08:36+09:00",
+   "key": "video:yt:lB0Jbm-nAiY",
+   "mid": 188
   }
  ],
  "tg_offset": 307482628,
