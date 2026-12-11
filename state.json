@@ -70,6 +70,7 @@
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/11/20261111_3-1794442031037.mp3?vod_id=C0000010545&podcast_id=P0000004925",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/11/20261125_3-1795654038905.mp3?vod_id=C0000010545&podcast_id=P0000004956",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261202_3-1796342065813.mp3?vod_id=C0000010545&podcast_id=P0000004971",
+  "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261209_3-1796948325885.mp3?vod_id=C0000010545&podcast_id=P0000004985",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid021qMysPEwqbmgz1UZfqc5w8vycqEYUQ1kBwT2mVN8ZikeURSwuXBjZ662FU1YTd3Ml",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid029G5iRtEsFix21ZRzthLsrXUhGrecXfsK6eodsXBgAmrF3qiDR2rHSbCSjHycXKVzl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid02GdrbhZLaUqoE4JaEEdbLvbLMUyrAxVD7MCMXnjNhvfmtgrq8BbQjmrTEHo1pbA7Cl",
@@ -206,6 +207,7 @@
   "show:cpbc:2026-11-11",
   "show:cpbc:2026-11-25",
   "show:cpbc:2026-12-02",
+  "show:cpbc:2026-12-09",
   "show:hk:2026-10-08",
   "show:hk:2026-10-09",
   "show:hk:2026-11-05",
@@ -341,16 +343,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-12T09:56:55.827425+09:00",
-   "kind": "sns",
-   "label": "장혜영 페이스북",
-   "title": "이재명 대통령은 권력형 성폭력 가해자 고 박원순 서울시장을 미화하는 발언을 철회하고 피해자에게 사과하라\n\n이재명 대통령이 고 박원순 전 서울시장을 “뛰어난 아이디어맨” “SNS의 중요성을 일깨워주신 분”으로 추켜세웠습니다. 그러나 박 전 서울시장은 자신의 비서를 성추행한 권력형 성폭력 가해자입니다.\n\n이재명 대통령이 박 전 시장을 개인적으로 어떻게...",
-   "link": "https://www.facebook.com/serious.hyeyeong/posts/pfbid029G5iRtEsFix21ZRzthLsrXUhGrecXfsK6eodsXBgAmrF3qiDR2rHSbCSjHycXKVzl",
-   "date": null,
-   "key": "manual:facebook:10244559007132874",
-   "mid": 93
-  },
   {
    "at": "2026-10-13T08:16:09.679588+09:00",
    "kind": "video",
@@ -1190,6 +1182,16 @@
    "date": "2026-12-09T00:38:03+09:00",
    "key": "video:yt:XPwt-Wn0RCM",
    "mid": 189
+  },
+  {
+   "at": "2026-12-11T19:06:43.114065+09:00",
+   "kind": "show",
+   "label": "cpbc 김준일의 시사천국",
+   "title": "12/9(수) [문성호·장혜영·김수민] \"권력 멀어진 징후\"…정치권은 언제 선거제 개혁을 말하는가",
+   "link": "https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261209_3-1796948325885.mp3?vod_id=C0000010545&podcast_id=P0000004985",
+   "date": "2026-12-09T09:18:46+09:00",
+   "key": "show:cpbc:2026-12-09",
+   "mid": 190
   }
  ],
  "tg_offset": 307482628,
