@@ -1,0 +1,27 @@
+name: 일회성 공지 게시
+
+on:
+  push:
+    branches: [notice-2026-12-12-security]
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 공지 게시 (평문, parse_mode 없음)
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          text = open("notice/2026-12-12-security.txt", encoding="utf-8").read()
+          data = urllib.parse.urlencode({"chat_id": "@janghyeyeong_quest", "text": text,
+                                         "disable_web_page_preview": "true"}).encode()
+          url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage"
+          r = json.load(urllib.request.urlopen(url, data, timeout=30))
+          if not r.get("ok"):
+              raise SystemExit(f"실패: {r}")
+          print("message_id =", r["result"]["message_id"])
+          PY
