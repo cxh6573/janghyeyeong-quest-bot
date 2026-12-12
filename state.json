@@ -88,6 +88,7 @@
   "link:yt:--_MYCn5mHY",
   "link:yt:-4iR3EInOKM",
   "link:yt:-6eVFE5gmfU",
+  "link:yt:-zJCgxyDGlM",
   "link:yt:1JtoCBBpo-8",
   "link:yt:1tWvxrLYoTo",
   "link:yt:2--_VGR9VWM",
@@ -219,6 +220,7 @@
   "show:hk:2026-11-21",
   "show:hk:2026-12-03",
   "show:hk:2026-12-05",
+  "show:hk:2026-12-12",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -1196,6 +1198,16 @@
    "date": "2026-12-12T10:30:14+09:00",
    "key": "show:cbs:2026-12-12",
    "mid": 192
+  },
+  {
+   "at": "2026-12-13T03:44:28.555611+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "청와대 만찬 전엔 기자회견, 만찬 후엔 '겸공' 등판한 정청래... '최소한의 도리'는 어디? ㅣ 주말에 모아보는 이슈전파사",
+   "link": "https://www.youtube.com/watch?v=-zJCgxyDGlM",
+   "date": "2026-12-12T18:00:39+09:00",
+   "key": "show:hk:2026-12-12",
+   "mid": 194
   }
  ],
  "tg_offset": 307482628,
