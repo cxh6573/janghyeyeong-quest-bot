@@ -87,6 +87,7 @@
   "link:https://www.instagram.com/p/Dd_HRL4Cayb/",
   "link:yt:--_MYCn5mHY",
   "link:yt:-4iR3EInOKM",
+  "link:yt:-6eVFE5gmfU",
   "link:yt:1JtoCBBpo-8",
   "link:yt:1tWvxrLYoTo",
   "link:yt:2--_VGR9VWM",
@@ -127,6 +128,7 @@
   "link:yt:e68RA8EBhTY",
   "link:yt:e6MZNH5Z-Mw",
   "link:yt:eBGAzdpDkbU",
+  "link:yt:emY3EOSyVkE",
   "link:yt:fmbdXgg9Zas",
   "link:yt:hYcX8SnKO5o",
   "link:yt:hp2r6f5Z6sw",
@@ -185,6 +187,7 @@
   "show:cbs:2026-10-31",
   "show:cbs:2026-11-14",
   "show:cbs:2026-11-28",
+  "show:cbs:2026-12-12",
   "show:cpbc:2020-02-10",
   "show:cpbc:2024-07-26",
   "show:cpbc:2026-04-30",
@@ -267,6 +270,7 @@
   "video:yt:e68RA8EBhTY",
   "video:yt:e6MZNH5Z-Mw",
   "video:yt:eBGAzdpDkbU",
+  "video:yt:emY3EOSyVkE",
   "video:yt:fmbdXgg9Zas",
   "video:yt:go9T8OW0wvU",
   "video:yt:hp2r6f5Z6sw",
@@ -343,26 +347,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-13T08:16:09.679588+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "슈뢰딩거의 손봉기,  청와대 vs 조희대 상황 정리",
-   "link": "https://www.youtube.com/watch?v=Wk3J711adSc",
-   "date": "2026-10-13T08:01:21+09:00",
-   "key": "video:yt:Wk3J711adSc",
-   "mid": 94
-  },
-  {
-   "at": "2026-10-13T10:58:26.822779+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "대통령의 SNS 이야기에 갑자기 박원순이 등장한 이유 [한국어CC] 빅토크",
-   "link": "https://www.youtube.com/watch?v=mjsgBuLNs7Y",
-   "date": "2026-10-13T10:39:38+09:00",
-   "key": "video:yt:mjsgBuLNs7Y",
-   "mid": 95
-  },
   {
    "at": "2026-10-14T17:25:20.442930+09:00",
    "kind": "home",
@@ -1192,6 +1176,26 @@
    "date": "2026-12-09T09:18:46+09:00",
    "key": "show:cpbc:2026-12-09",
    "mid": 190
+  },
+  {
+   "at": "2026-12-12T12:22:20.200994+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "낙마할 이유 무수한데... 청와대가 한준호 밀어붙이는 이유",
+   "link": "https://www.youtube.com/watch?v=emY3EOSyVkE",
+   "date": "2026-12-12T10:00:29+09:00",
+   "key": "video:yt:emY3EOSyVkE",
+   "mid": 191
+  },
+  {
+   "at": "2026-12-12T12:22:23.988867+09:00",
+   "kind": "show",
+   "label": "CBS 주말뉴스쇼",
+   "title": "대통령이 한준호 밀어붙이는 이유는? (장윤미, 김종혁, 장혜영)",
+   "link": "https://www.youtube.com/watch?v=-6eVFE5gmfU",
+   "date": "2026-12-12T10:30:14+09:00",
+   "key": "show:cbs:2026-12-12",
+   "mid": 192
   }
  ],
  "tg_offset": 307482628,
