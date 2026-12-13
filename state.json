@@ -117,6 +117,7 @@
   "link:yt:X4Tv_CL2ipU",
   "link:yt:XPwt-Wn0RCM",
   "link:yt:Z6W69eTJyXA",
+  "link:yt:_BxEyug7zx0",
   "link:yt:_rYKTBbg26w",
   "link:yt:aKoCBi9n5D4",
   "link:yt:ayefKfiHlvE",
@@ -221,6 +222,7 @@
   "show:hk:2026-12-03",
   "show:hk:2026-12-05",
   "show:hk:2026-12-12",
+  "show:hk:2026-12-13",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -1208,6 +1210,16 @@
    "date": "2026-12-12T18:00:39+09:00",
    "key": "show:hk:2026-12-12",
    "mid": 194
+  },
+  {
+   "at": "2026-12-13T16:45:46.386099+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "헌정사 첫 대법원장 탄핵 가결·직무정지… ‘위헌 없다’ 반발부터 헌재 전망까지 ㅣ 주말에 모아보는 이슈전파사",
+   "link": "https://www.youtube.com/watch?v=_BxEyug7zx0",
+   "date": "2026-12-13T15:00:39+09:00",
+   "key": "show:hk:2026-12-13",
+   "mid": 195
   }
  ],
  "tg_offset": 307482628,
