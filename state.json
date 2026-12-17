@@ -104,6 +104,7 @@
   "link:yt:8Cl1aTAsfUM",
   "link:yt:8nE2bvfhDJs",
   "link:yt:Be6fXx7DBYs",
+  "link:yt:CcwqMp0qKFY",
   "link:yt:GVpyykNrtko",
   "link:yt:Gm65GBSEdc4",
   "link:yt:Iit3F6mwKhA",
@@ -119,6 +120,7 @@
   "link:yt:Wk3J711adSc",
   "link:yt:X4Tv_CL2ipU",
   "link:yt:XPwt-Wn0RCM",
+  "link:yt:Y7VaqCj2BKE",
   "link:yt:Z6W69eTJyXA",
   "link:yt:_BxEyug7zx0",
   "link:yt:_rYKTBbg26w",
@@ -230,6 +232,7 @@
   "show:hk:2026-12-05",
   "show:hk:2026-12-12",
   "show:hk:2026-12-13",
+  "show:hk:2026-12-17",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -237,6 +240,7 @@
   "show:sbs:2026-11-12",
   "show:sbs:2026-11-26",
   "show:sbs:2026-12-03",
+  "show:sbs:2026-12-17",
   "video:yt:-4iR3EInOKM",
   "video:yt:1JtoCBBpo-8",
   "video:yt:2--_VGR9VWM",
@@ -1222,6 +1226,26 @@
    "date": "2026-12-16T09:20:10+09:00",
    "key": "show:cpbc:2026-12-16",
    "mid": 202
+  },
+  {
+   "at": "2026-12-17T18:18:15.975347+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "[이슈전파사 LIVE] 김민석 “탄핵, 분위기 쇄신용 아냐” / 탄핵소추 대리인단 '구인난', 조희대는 ‘초호화’ 구성 / ‘한동훈 봉변’ 진실 공방 I 261217(목)",
+   "link": "https://www.youtube.com/watch?v=CcwqMp0qKFY",
+   "date": "2026-12-17T16:04:54+09:00",
+   "key": "show:hk:2026-12-17",
+   "mid": 203
+  },
+  {
+   "at": "2026-12-17T18:18:19.634049+09:00",
+   "kind": "show",
+   "label": "SBS 최선호의 뉴스직격",
+   "title": "[뉴스직격]정청래 \"조희대 탄핵은 당 분위기 일신’'파장..김민석 맞붙어/'민주당내홍 책임 누구'?/한동훈 에코백 봉변에 '왜 갔나' 공방?/조응천 김근식 장혜영[조근조근]1217",
+   "link": "https://www.youtube.com/watch?v=Y7VaqCj2BKE",
+   "date": "2026-12-17T18:05:03+09:00",
+   "key": "show:sbs:2026-12-17",
+   "mid": 204
   }
  ],
  "tg_offset": 307482628,
