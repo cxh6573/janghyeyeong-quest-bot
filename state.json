@@ -107,6 +107,7 @@
   "link:yt:CcwqMp0qKFY",
   "link:yt:GVpyykNrtko",
   "link:yt:Gm65GBSEdc4",
+  "link:yt:IFWwDb7gwA0",
   "link:yt:Iit3F6mwKhA",
   "link:yt:IjOh7EioiHI",
   "link:yt:JHlfv_Oyp9U",
@@ -151,6 +152,7 @@
   "link:yt:u5A_xTd6vIQ",
   "link:yt:v1tEp5cvhS0",
   "link:yt:vDIAUgKbZuY",
+  "link:yt:yTuqTtyDkog",
   "link:yt:zMeB78cl1w0",
   "link:yt:zYW6D0z2yXE",
   "link:yt:zlYwat7-4eM",
@@ -257,6 +259,7 @@
   "video:yt:Gm65GBSEdc4",
   "video:yt:HGb86TtdClA",
   "video:yt:HxQTszQ2jZQ",
+  "video:yt:IFWwDb7gwA0",
   "video:yt:JHlfv_Oyp9U",
   "video:yt:K4TMH7jljyY",
   "video:yt:K8IhBChvjPc",
@@ -304,6 +307,7 @@
   "video:yt:u_UK4SvGACc",
   "video:yt:v1tEp5cvhS0",
   "video:yt:vDIAUgKbZuY",
+  "video:yt:yTuqTtyDkog",
   "video:yt:z98Vwhl_gn4",
   "video:yt:zMeB78cl1w0"
  ],
@@ -367,26 +371,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-18T19:52:51.446374+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "대권용 팀킬 시동 건 추미애, 난감한 민주당",
-   "link": "https://www.youtube.com/watch?v=kMnaPQbA9c4",
-   "date": "2026-10-18T19:28:37+09:00",
-   "key": "video:yt:kMnaPQbA9c4",
-   "mid": 103
-  },
-  {
-   "at": "2026-10-18T19:52:55.366209+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "어린이집, 생리용품, 발달장애인 예산부터 깎고 보는 경기도지사 추미애",
-   "link": "https://www.youtube.com/watch?v=KXWXGO9iQHs",
-   "date": "2026-10-18T19:31:36+09:00",
-   "key": "video:yt:KXWXGO9iQHs",
-   "mid": 104
-  },
   {
    "at": "2026-10-20T10:29:38.435565+09:00",
    "kind": "video",
@@ -1246,6 +1230,26 @@
    "date": "2026-12-17T18:05:03+09:00",
    "key": "show:sbs:2026-12-17",
    "mid": 204
+  },
+  {
+   "at": "2026-12-18T00:57:36.764033+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "장혜영이 조희대 탄핵 반대 현수막을 거는 이유",
+   "link": "https://www.youtube.com/watch?v=yTuqTtyDkog",
+   "date": "2026-12-18T00:15:39+09:00",
+   "key": "video:yt:yTuqTtyDkog",
+   "mid": 205
+  },
+  {
+   "at": "2026-12-18T00:57:40.742249+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "조희대 비판하면서 탄핵도 반대할 수 있는 이유",
+   "link": "https://www.youtube.com/watch?v=IFWwDb7gwA0",
+   "date": "2026-12-18T00:33:11+09:00",
+   "key": "video:yt:IFWwDb7gwA0",
+   "mid": 206
   }
  ],
  "tg_offset": 307482628,
