@@ -114,6 +114,7 @@
   "link:yt:K8IhBChvjPc",
   "link:yt:KXWXGO9iQHs",
   "link:yt:NV1lrRQ9P2A",
+  "link:yt:OFQdIx0IS8o",
   "link:yt:SeTN4OYFNcI",
   "link:yt:TINC8FC88YQ",
   "link:yt:Ukkl1UK_tNc",
@@ -172,6 +173,7 @@
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
   "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
   "manual:yt:3oilRyYfSYw",
+  "manual:yt:OFQdIx0IS8o",
   "news:대통령은SNS를끄고피해자의책을읽으시라",
   "news:대화나누는정용환장혜영공소청장직무대리포",
   "news:박원순은아이디어맨칭찬에장혜영성폭력가해",
@@ -1250,6 +1252,16 @@
    "date": "2026-12-18T00:33:11+09:00",
    "key": "video:yt:IFWwDb7gwA0",
    "mid": 206
+  },
+  {
+   "at": "2026-12-18T06:24:09.979224+09:00",
+   "kind": "video",
+   "label": "SPNS TV 유튜브 (슈즈오프 팟캐스트)",
+   "title": "아직 끝나지 않은 페미니즘 담론 | 장혜영과 슈즈오프 EP.139",
+   "link": "https://youtu.be/OFQdIx0IS8o",
+   "date": null,
+   "key": "manual:yt:OFQdIx0IS8o",
+   "mid": 207
   }
  ],
  "tg_offset": 307482628,
@@ -1269,7 +1281,8 @@
   "manual:facebook:10245551097374510",
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
   "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
-  "manual:yt:3oilRyYfSYw"
+  "manual:yt:3oilRyYfSYw",
+  "manual:yt:OFQdIx0IS8o"
  ],
  "deleted": [
   {
