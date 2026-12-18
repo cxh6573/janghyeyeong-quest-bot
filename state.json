@@ -80,6 +80,7 @@
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid036ZUrR2vbp39sXS62C4DPG9Hcmswmcq6UK3hFTVRHPoS7HJf17dCYxCUWfWYi54ghl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0GkK7onxTsYbyey2ibN1uRCXxZ9Le9qWgQTJ2DjCWpzpdW6F42dFkjKmgRCX4qrfal",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0M63RAwcymEkwM8qsu7X8oxKJyVAg3WFuXhzNoCAE3kMVu9uuQ21Xx7ufTFhzCBGbl",
+  "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0NQJGDnDshgveZ9vcsE1DdJmsrNWUPRVM9J9xYQ7RZUngWHVpx9Gfs5RGby6q3Sphl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0VHrhZgAueRVk4RdjeuGAowUzcL8UWeH7GuHbp1XYnHMDJdjCVJDwcZHv4zb5xRMhl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0VzwwMFkNeUUFgitbErbqBAfgiNWxrMjuWu8xJ3MjwVWJiN99gbYuW7KKAPKsDQF5l",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid0WQQCoTDiK1H1ffmBSaBnebJ86MtzGKS3gYbAjJz4y5U3sA1yvcksmexfME3UYSF1l",
@@ -170,6 +171,7 @@
   "manual:facebook:10245003602487480",
   "manual:facebook:10245004593592257",
   "manual:facebook:10245551097374510",
+  "manual:facebook:10246173701979236",
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
   "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
   "manual:yt:3oilRyYfSYw",
@@ -1262,9 +1264,19 @@
    "date": null,
    "key": "manual:yt:OFQdIx0IS8o",
    "mid": 207
+  },
+  {
+   "at": "2026-12-18T19:32:45.379865+09:00",
+   "kind": "sns",
+   "label": "장혜영 페이스북",
+   "title": "지금 민주주의를 지키는 것은 혼란한 상황 속에서도 자기 머리와 마음으로 최선을 다해 옳고 그름을 판단하려 노력하는 한 사람 한 사람의 존재다. \n\n자기자신이 되지 못하면서 대체 무엇이 될 수 있나. 설령 무엇이 된다 한들 그게 남의 흉내지 자기실현인가.\n\n우선 자기자신이 되려는 모든 노력들을 응원한다. \n\n또한 자기 머리로 생각하기를 멈추고 남들처럼...",
+   "link": "https://www.facebook.com/serious.hyeyeong/posts/pfbid0NQJGDnDshgveZ9vcsE1DdJmsrNWUPRVM9J9xYQ7RZUngWHVpx9Gfs5RGby6q3Sphl",
+   "date": null,
+   "key": "manual:facebook:10246173701979236",
+   "mid": 208
   }
  ],
- "tg_offset": 307482628,
+ "tg_offset": 307482629,
  "manual_done": [
   "manual:facebook:10232576611540473",
   "manual:facebook:10244424907220460",
@@ -1279,6 +1291,7 @@
   "manual:facebook:10245003602487480",
   "manual:facebook:10245004593592257",
   "manual:facebook:10245551097374510",
+  "manual:facebook:10246173701979236",
   "manual:https://h21.hani.co.kr/arti/politics/politics_general/60087.html",
   "manual:https://www.instagram.com/p/Dd_HRL4Cayb/",
   "manual:yt:3oilRyYfSYw",
