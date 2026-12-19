@@ -123,6 +123,7 @@
   "link:yt:Wk3J711adSc",
   "link:yt:X4Tv_CL2ipU",
   "link:yt:XPwt-Wn0RCM",
+  "link:yt:XjoqyiptzKQ",
   "link:yt:Y7VaqCj2BKE",
   "link:yt:Z6W69eTJyXA",
   "link:yt:_BxEyug7zx0",
@@ -204,6 +205,7 @@
   "show:cbs:2026-11-14",
   "show:cbs:2026-11-28",
   "show:cbs:2026-12-12",
+  "show:cbs:2026-12-19",
   "show:cpbc:2020-02-10",
   "show:cpbc:2024-07-26",
   "show:cpbc:2026-04-30",
@@ -1274,6 +1276,16 @@
    "date": null,
    "key": "manual:facebook:10246173701979236",
    "mid": 208
+  },
+  {
+   "at": "2026-12-19T09:06:43.166102+09:00",
+   "kind": "show",
+   "label": "CBS 주말뉴스쇼",
+   "title": "12/19(토) | 주말뉴스쇼 | 앤비디아 폭등, 마이크론 폭락. 왜? (김대호 박사) | 대학가의 대법원장 탄핵 반대 성명, 정국 분기점 되나? (여선웅, 송영훈, 김종일)",
+   "link": "https://www.youtube.com/watch?v=XjoqyiptzKQ",
+   "date": "2026-12-19T08:57:59+09:00",
+   "key": "show:cbs:2026-12-19",
+   "mid": 209
   }
  ],
  "tg_offset": 307482629,
