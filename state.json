@@ -109,6 +109,7 @@
   "link:yt:D2hqocOKfwc",
   "link:yt:GVpyykNrtko",
   "link:yt:Gm65GBSEdc4",
+  "link:yt:HY18n95Rx-s",
   "link:yt:IFWwDb7gwA0",
   "link:yt:Iit3F6mwKhA",
   "link:yt:IjOh7EioiHI",
@@ -242,6 +243,7 @@
   "show:hk:2026-12-12",
   "show:hk:2026-12-13",
   "show:hk:2026-12-17",
+  "show:hk:2026-12-19",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -1288,6 +1290,16 @@
    "date": "2026-12-19T13:28:51+09:00",
    "key": "video:yt:D2hqocOKfwc",
    "mid": 210
+  },
+  {
+   "at": "2026-12-19T19:47:08.973016+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "한준호 장관 임명 재가, 파급력은?ㅣ 주말에 모아보는 이슈전파사",
+   "link": "https://www.youtube.com/watch?v=HY18n95Rx-s",
+   "date": "2026-12-19T15:00:25+09:00",
+   "key": "show:hk:2026-12-19",
+   "mid": 211
   }
  ],
  "tg_offset": 307482629,
