@@ -105,6 +105,7 @@
   "link:yt:8Cl1aTAsfUM",
   "link:yt:8nE2bvfhDJs",
   "link:yt:Be6fXx7DBYs",
+  "link:yt:CAA80ZKIHlE",
   "link:yt:CcwqMp0qKFY",
   "link:yt:D2hqocOKfwc",
   "link:yt:GVpyykNrtko",
@@ -245,6 +246,7 @@
   "show:hk:2026-12-13",
   "show:hk:2026-12-17",
   "show:hk:2026-12-19",
+  "show:hk:2026-12-20",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -1282,6 +1284,16 @@
    "date": "2026-12-20T07:00:00+09:00",
    "key": "news:올연말내곁의누군가에게구멍청을대접하고싶",
    "mid": 212
+  },
+  {
+   "at": "2026-12-20T15:52:39.992107+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "“저 정도도 못 하나” 이순채 설화부터 “정상회담 못해” 직후 청와대 발표, 겸공 실댓 130만 건 분석해 보니 이재명 대통령 비판 72.4% ㅣ 주말에 모아보는 이슈전파사",
+   "link": "https://www.youtube.com/watch?v=CAA80ZKIHlE",
+   "date": "2026-12-20T15:00:01+09:00",
+   "key": "show:hk:2026-12-20",
+   "mid": 213
   }
  ],
  "tg_offset": 307482629,
