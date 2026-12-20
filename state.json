@@ -186,6 +186,7 @@
   "news:방황하는사랑의정치이제탁자를뒤엎을때다t",
   "news:신체침해강요국회와정부책임이더크다",
   "news:업무보고하는장혜영수원광역공소청장직무대",
+  "news:올연말내곁의누군가에게구멍청을대접하고싶",
   "news:의원직사퇴거부용혜인소수정당어려움양해장",
   "news:장혜영박원순미화발언철회하고피해자에사과",
   "news:장혜영박원순미화비판권력형성폭력잊었나발",
@@ -346,6 +347,7 @@
   "여권진보진영용혜인비판분출정의당반칙으로",
   "여성계도반대하는용혜인정책전문성시험대",
   "여성국회의원비율한국앞지른몽골박영선변화",
+  "올연말내곁의누군가에게구멍청을대접하고싶",
   "용혜인과욕이다시불러낸위성정당논란장혜영",
   "용혜인으로재소환된장혜영위성정당세번째는",
   "용혜인의원직유지놓고도엇갈린목소리당사자",
@@ -381,36 +383,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-21T09:04:42.982089+09:00",
-   "kind": "sns",
-   "label": "장혜영 페이스북",
-   "title": "“조국의 한동훈 공격이 감흥을 못 만들어내는 이유도 이와 같다.”\n\n정주식 님 5년전 오늘 글이라는데 어제 쓴 글처럼 느껴진다.",
-   "link": "https://www.facebook.com/serious.hyeyeong/posts/pfbid0323bKqdESYbLsUVtoy8jWKBUJMN1PnVVY8wYg3eDKT1mXr9uDQXuUx8nqqsnsrnKBl",
-   "date": null,
-   "key": "manual:facebook:10244763722370627",
-   "mid": 109
-  },
-  {
-   "at": "2026-10-21T09:04:47.108170+09:00",
-   "kind": "sns",
-   "label": "장혜영 페이스북",
-   "title": "아리셀 대법원 판결은 가해자에게 유죄를 선고했지만 그 죄의 무게를 충분히 헤아리지도, 그럼에도 유죄인 이유를 분명한 언어로 판시하지도 않았다. \n\n법의 언어는 생활세계와 동떨어진 기술문서가 아니라 사람들이 이해하고 가치를 느낄 수 있는 언어로 쓰여져야 한다. 여러모로 유감스런 판결이다. \n\n오랫동안 싸워오신 아리셀 참사 유족들과 연대 시민들께 다시 한번...",
-   "link": "https://www.facebook.com/serious.hyeyeong/posts/pfbid021qMysPEwqbmgz1UZfqc5w8vycqEYUQ1kBwT2mVN8ZikeURSwuXBjZ662FU1YTd3Ml",
-   "date": null,
-   "key": "manual:facebook:10244763779452054",
-   "mid": 110
-  },
-  {
-   "at": "2026-10-21T09:04:51.260877+09:00",
-   "kind": "sns",
-   "label": "장혜영 페이스북",
-   "title": "이런 역사가 있었다.",
-   "link": "https://www.facebook.com/serious.hyeyeong/posts/pfbid0xoeFW4EUFfouNKEcJULRqMdCa6Pe2LdW7CWr7WA1Mpd2pG2DohNDXrnVVo39wf6Bl",
-   "date": null,
-   "key": "manual:facebook:10244769387792259",
-   "mid": 111
-  },
   {
    "at": "2026-10-22T23:07:55.166138+09:00",
    "kind": "video",
@@ -1300,6 +1272,16 @@
    "date": "2026-12-19T15:00:25+09:00",
    "key": "show:hk:2026-12-19",
    "mid": 211
+  },
+  {
+   "at": "2026-12-20T10:18:12.859567+09:00",
+   "kind": "column",
+   "label": "한겨레 토요판 · 장혜영의 읽고사니즘",
+   "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
+   "link": "https://www.hani.co.kr/arti/culture/book/1292757.html",
+   "date": "2026-12-20T07:00:00+09:00",
+   "key": "news:올연말내곁의누군가에게구멍청을대접하고싶",
+   "mid": 212
   }
  ],
  "tg_offset": 307482629,
