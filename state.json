@@ -155,6 +155,8 @@
   "link:yt:o9VlY9T0h3U",
   "link:yt:ove2uw905Xc",
   "link:yt:qDcgK1QYb4Q",
+  "link:yt:qppI63qJX4Y",
+  "link:yt:tJCyzy55QfI",
   "link:yt:u5A_xTd6vIQ",
   "link:yt:v1tEp5cvhS0",
   "link:yt:vDIAUgKbZuY",
@@ -315,6 +317,8 @@
   "video:yt:oPFBeo-coVk",
   "video:yt:ove2uw905Xc",
   "video:yt:qDcgK1QYb4Q",
+  "video:yt:qppI63qJX4Y",
+  "video:yt:tJCyzy55QfI",
   "video:yt:tSwsolEmHoM",
   "video:yt:u6oUcOfyyvI",
   "video:yt:u_UK4SvGACc",
@@ -385,16 +389,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-22T23:07:55.166138+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "한동훈 딸 허위 스펙 논란, 단 한 사람은 입 다물어야",
-   "link": "https://www.youtube.com/watch?v=qDcgK1QYb4Q",
-   "date": "2026-10-22T22:35:54+09:00",
-   "key": "video:yt:qDcgK1QYb4Q",
-   "mid": 112
-  },
   {
    "at": "2026-10-24T15:09:59.595367+09:00",
    "kind": "video",
@@ -1294,6 +1288,26 @@
    "date": "2026-12-20T15:00:01+09:00",
    "key": "show:hk:2026-12-20",
    "mid": 213
+  },
+  {
+   "at": "2026-12-22T00:19:46.441716+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "조희대 탄핵은 민주당 단합대회, 사실상 인정한 정청래",
+   "link": "https://www.youtube.com/watch?v=qppI63qJX4Y",
+   "date": "2026-12-21T18:14:10+09:00",
+   "key": "video:yt:qppI63qJX4Y",
+   "mid": 216
+  },
+  {
+   "at": "2026-12-22T00:19:50.193894+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "국민의힘-개혁신당-한동훈, 계속 따로 노는 실력 없는 야당들",
+   "link": "https://www.youtube.com/watch?v=tJCyzy55QfI",
+   "date": "2026-12-21T18:26:33+09:00",
+   "key": "video:yt:tJCyzy55QfI",
+   "mid": 217
   }
  ],
  "tg_offset": 307482629,
