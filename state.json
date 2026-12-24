@@ -72,6 +72,7 @@
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261202_3-1796342065813.mp3?vod_id=C0000010545&podcast_id=P0000004971",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261209_3-1796948325885.mp3?vod_id=C0000010545&podcast_id=P0000004985",
   "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261216_3-1797466809079.mp3?vod_id=C0000010545&podcast_id=P0000005000",
+  "link:https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261223_3-1798070388247.mp3?vod_id=C0000010545&podcast_id=P0000005016",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid021qMysPEwqbmgz1UZfqc5w8vycqEYUQ1kBwT2mVN8ZikeURSwuXBjZ662FU1YTd3Ml",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid029G5iRtEsFix21ZRzthLsrXUhGrecXfsK6eodsXBgAmrF3qiDR2rHSbCSjHycXKVzl",
   "link:https://www.facebook.com/serious.hyeyeong/posts/pfbid02GdrbhZLaUqoE4JaEEdbLvbLMUyrAxVD7MCMXnjNhvfmtgrq8BbQjmrTEHo1pbA7Cl",
@@ -237,6 +238,7 @@
   "show:cpbc:2026-12-02",
   "show:cpbc:2026-12-09",
   "show:cpbc:2026-12-16",
+  "show:cpbc:2026-12-23",
   "show:hk:2026-10-08",
   "show:hk:2026-10-09",
   "show:hk:2026-11-05",
@@ -391,16 +393,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-25T07:19:17.822128+09:00",
-   "kind": "column",
-   "label": "한겨레 토요판 · 장혜영의 읽고사니즘",
-   "title": "대통령은 SNS를 끄고 피해자의 책을 읽으시라 [.txt]",
-   "link": "https://www.hani.co.kr/arti/culture/book/1283968.html",
-   "date": "2026-10-25T07:00:00+09:00",
-   "key": "news:대통령은SNS를끄고피해자의책을읽으시라",
-   "mid": 115
-  },
   {
    "at": "2026-10-27T15:01:28.564054+09:00",
    "kind": "video",
@@ -1300,6 +1292,16 @@
    "date": "2026-12-22T10:00:06+09:00",
    "key": "video:yt:_9cOeD6wswY",
    "mid": 218
+  },
+  {
+   "at": "2026-12-24T11:16:49.949305+09:00",
+   "kind": "show",
+   "label": "cpbc 김준일의 시사천국",
+   "title": "12/23(수) [문성호·장혜영·김수민] 공공기관 이전 발표…\"도시 설계 먼저, 지지율 높을 때 추진했어야\"",
+   "link": "https://podcast-aod.cpbc.co.kr/cpbfm/2026/12/20261223_3-1798070388247.mp3?vod_id=C0000010545&podcast_id=P0000005016",
+   "date": "2026-12-23T08:59:48+09:00",
+   "key": "show:cpbc:2026-12-23",
+   "mid": 219
   }
  ],
  "tg_offset": 307482629,
