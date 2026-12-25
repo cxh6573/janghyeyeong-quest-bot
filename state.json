@@ -105,6 +105,7 @@
   "link:yt:7QqFwa4L0Oo",
   "link:yt:8Cl1aTAsfUM",
   "link:yt:8nE2bvfhDJs",
+  "link:yt:BAVnSTZ7IHY",
   "link:yt:Be6fXx7DBYs",
   "link:yt:CAA80ZKIHlE",
   "link:yt:CcwqMp0qKFY",
@@ -194,6 +195,7 @@
   "news:업무보고하는장혜영수원광역공소청장직무대",
   "news:올연말내곁의누군가에게구멍청을대접하고싶",
   "news:의원직사퇴거부용혜인소수정당어려움양해장",
+  "news:장혜영민주DJ유산탕진탄핵이제라도철회하",
   "news:장혜영박원순미화발언철회하고피해자에사과",
   "news:장혜영박원순미화비판권력형성폭력잊었나발",
   "news:장혜영에게차별금지법은운명이었다평범한미",
@@ -270,6 +272,7 @@
   "video:yt:8nE2bvfhDJs",
   "video:yt:9X5yNumMJPs",
   "video:yt:Akds_FfNf58",
+  "video:yt:BAVnSTZ7IHY",
   "video:yt:D2hqocOKfwc",
   "video:yt:DgHKC86gyu4",
   "video:yt:E5KpwPXm6l8",
@@ -368,6 +371,7 @@
   "잊히지않도록기억해야할산업재해이야기",
   "장관의원겸직용혜인감싼박래군궤변놀라워장",
   "장혜영갑작스런장관인선내사람꽂는자리로본",
+  "장혜영민주DJ유산탕진탄핵이제라도철회하",
   "장혜영박원순미화발언철회하고피해자에사과",
   "장혜영박원순미화비판권력형성폭력잊었나발",
   "장혜영반칙해서얻게된비례대표유지이해해달",
@@ -1314,6 +1318,26 @@
    "date": "2026-12-25T23:26:32+09:00",
    "key": "video:yt:zpkP7VRrALE",
    "mid": 220
+  },
+  {
+   "at": "2026-12-26T05:54:57.553821+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "학생총회에서는 왜 조희대 탄핵 얘기만 할까",
+   "link": "https://www.youtube.com/watch?v=BAVnSTZ7IHY",
+   "date": "2026-12-26T01:31:40+09:00",
+   "key": "video:yt:BAVnSTZ7IHY",
+   "mid": 221
+  },
+  {
+   "at": "2026-12-26T05:55:01.221007+09:00",
+   "kind": "news",
+   "label": "노컷뉴스",
+   "title": "장혜영 \"민주, DJ·盧 유산 탕진…曺탄핵 이제라도 철회하라\"",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rYW1GVl8tUHJjX3ZxTm5XWVNhWWQ0ZUZrbWE4M2pMT3ZGRGpxRjRPR09QYVMxMzZXU0JMTndidDNzVndxV1l6aVRLYjNxY3YwWnc?oc=5",
+   "date": "2026-12-26T05:00:00+09:00",
+   "key": "news:장혜영민주DJ유산탕진탄핵이제라도철회하",
+   "mid": 222
   }
  ],
  "tg_offset": 307482629,
