@@ -119,6 +119,7 @@
   "link:yt:JHlfv_Oyp9U",
   "link:yt:K8IhBChvjPc",
   "link:yt:KXWXGO9iQHs",
+  "link:yt:N2yhjeHHMCw",
   "link:yt:NV1lrRQ9P2A",
   "link:yt:OFQdIx0IS8o",
   "link:yt:SeTN4OYFNcI",
@@ -217,6 +218,7 @@
   "show:cbs:2026-11-28",
   "show:cbs:2026-12-12",
   "show:cbs:2026-12-19",
+  "show:cbs:2026-12-26",
   "show:cpbc:2020-02-10",
   "show:cpbc:2024-07-26",
   "show:cpbc:2026-04-30",
@@ -1338,6 +1340,16 @@
    "date": "2026-12-26T05:00:00+09:00",
    "key": "news:장혜영민주DJ유산탕진탄핵이제라도철회하",
    "mid": 222
+  },
+  {
+   "at": "2026-12-26T09:55:18.648230+09:00",
+   "kind": "show",
+   "label": "CBS 주말뉴스쇼",
+   "title": "12/26(토) | 주말뉴스쇼 | 미중 무역휴전 연장, 산타랠리로 이어질까?(김대호 박사) | 대학가의 탄핵 규탄 물결, 민주당의 대응은?(이동학, 김종혁, 장혜영)",
+   "link": "https://www.youtube.com/watch?v=N2yhjeHHMCw",
+   "date": "2026-12-26T08:57:40+09:00",
+   "key": "show:cbs:2026-12-26",
+   "mid": 223
   }
  ],
  "tg_offset": 307482629,
