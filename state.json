@@ -148,6 +148,7 @@
   "link:yt:eBGAzdpDkbU",
   "link:yt:emY3EOSyVkE",
   "link:yt:fmbdXgg9Zas",
+  "link:yt:hRh3wh12IFY",
   "link:yt:hYcX8SnKO5o",
   "link:yt:hp2r6f5Z6sw",
   "link:yt:jQ-YN2Oh0g0",
@@ -318,6 +319,7 @@
   "video:yt:emY3EOSyVkE",
   "video:yt:fmbdXgg9Zas",
   "video:yt:go9T8OW0wvU",
+  "video:yt:hRh3wh12IFY",
   "video:yt:hp2r6f5Z6sw",
   "video:yt:kMnaPQbA9c4",
   "video:yt:lB0Jbm-nAiY",
@@ -401,16 +403,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-10-27T15:01:28.564054+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "태국의 여성 정치인 쿤티다 릉루엥키앗 (Kunthida Rungruengkiat) 전 전진당 부대표 전격 인터뷰",
-   "link": "https://www.youtube.com/watch?v=NV1lrRQ9P2A",
-   "date": "2026-10-27T14:38:35+09:00",
-   "key": "video:yt:NV1lrRQ9P2A",
-   "mid": 117
-  },
   {
    "at": "2026-10-29T10:06:23.886203+09:00",
    "kind": "show",
@@ -1350,6 +1342,16 @@
    "date": "2026-12-26T08:57:40+09:00",
    "key": "show:cbs:2026-12-26",
    "mid": 223
+  },
+  {
+   "at": "2026-12-26T15:59:09.858360+09:00",
+   "kind": "video",
+   "label": "장혜영 유튜브",
+   "title": "2026 올한해, 가장 의미 있었던 정치 뉴스는?",
+   "link": "https://www.youtube.com/watch?v=hRh3wh12IFY",
+   "date": "2026-12-26T10:00:03+09:00",
+   "key": "video:yt:hRh3wh12IFY",
+   "mid": 224
   }
  ],
  "tg_offset": 307482629,
