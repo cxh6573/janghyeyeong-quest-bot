@@ -152,6 +152,7 @@
   "link:yt:emY3EOSyVkE",
   "link:yt:ey6Mvsk_5dE",
   "link:yt:fmbdXgg9Zas",
+  "link:yt:fuB5JgAtJZQ",
   "link:yt:hRh3wh12IFY",
   "link:yt:hYcX8SnKO5o",
   "link:yt:hp2r6f5Z6sw",
@@ -163,6 +164,7 @@
   "link:yt:mjsgBuLNs7Y",
   "link:yt:o9VlY9T0h3U",
   "link:yt:ove2uw905Xc",
+  "link:yt:ptCYOJI5F9I",
   "link:yt:qDcgK1QYb4Q",
   "link:yt:qppI63qJX4Y",
   "link:yt:tJCyzy55QfI",
@@ -263,6 +265,7 @@
   "show:hk:2026-12-17",
   "show:hk:2026-12-19",
   "show:hk:2026-12-20",
+  "show:hk:2026-12-31",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -272,6 +275,7 @@
   "show:sbs:2026-12-03",
   "show:sbs:2026-12-17",
   "show:sbs:2026-12-28",
+  "show:sbs:2026-12-31",
   "video:yt:-4iR3EInOKM",
   "video:yt:1JtoCBBpo-8",
   "video:yt:2--_VGR9VWM",
@@ -410,36 +414,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-11-01T13:25:06.450326+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "다니는 학교가 미래 정한다? 프랑스 학생들의 극대노",
-   "link": "https://www.youtube.com/watch?v=aKoCBi9n5D4",
-   "date": "2026-11-01T13:10:31+09:00",
-   "key": "video:yt:aKoCBi9n5D4",
-   "mid": 125
-  },
-  {
-   "at": "2026-11-01T13:25:10.206180+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "유럽 학생 시위 강경 진압, 범죄 전에 미리 가둔다고?",
-   "link": "https://www.youtube.com/watch?v=JHlfv_Oyp9U",
-   "date": "2026-11-01T13:13:29+09:00",
-   "key": "video:yt:JHlfv_Oyp9U",
-   "mid": 126
-  },
-  {
-   "at": "2026-11-01T18:36:23.267277+09:00",
-   "kind": "column",
-   "label": "일다 정치칼럼",
-   "title": "청년 정치, ‘누구 때문에 망했다’…손쉬운 비판 넘어",
-   "link": "https://www.ildaro.com/10582",
-   "date": "2026-11-01T18:04:00+09:00",
-   "key": "news:청년정치누구때문에망했다손쉬운비판넘어",
-   "mid": 127
-  },
   {
    "at": "2026-11-02T14:40:49.016632+09:00",
    "kind": "home",
@@ -1339,6 +1313,26 @@
    "date": "2026-12-30T09:06:15+09:00",
    "key": "show:cpbc:2026-12-30",
    "mid": 229
+  },
+  {
+   "at": "2026-12-31T19:53:38.821167+09:00",
+   "kind": "show",
+   "label": "SBS 최선호의 뉴스직격",
+   "title": "[뉴스직격] 2026년 가장 기억에 남는 건?배현진 “새해에 만납시다, 장동혁”/조응천 김근식 장혜영[조근조근]1231",
+   "link": "https://www.youtube.com/watch?v=ptCYOJI5F9I",
+   "date": "2026-12-31T19:33:54+09:00",
+   "key": "show:sbs:2026-12-31",
+   "mid": 230
+  },
+  {
+   "at": "2026-12-31T19:53:42.567894+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "2027년에도 이슈전파사는 현명한 공론장이 되길",
+   "link": "https://www.youtube.com/watch?v=fuB5JgAtJZQ",
+   "date": "2026-12-31T19:45:21+09:00",
+   "key": "show:hk:2026-12-31",
+   "mid": 231
   }
  ],
  "tg_offset": 307482629,
