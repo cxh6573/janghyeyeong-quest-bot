@@ -9,6 +9,7 @@
   "home:https://mangwonjeongx.org/article/?idx=176151182&bmode=view",
   "home:https://mangwonjeongx.org/article/?idx=176151284&bmode=view",
   "home:https://mangwonjeongx.org/article/?idx=177426333&bmode=view",
+  "home:https://mangwonjeongx.org/article/?idx=177518647&bmode=view",
   "home:https://mangwonjeongx.org/janghyeyeongnow/?idx=174630720&bmode=view",
   "home:https://mangwonjeongx.org/janghyeyeongnow/?idx=174630764&bmode=view",
   "home:https://mangwonjeongx.org/janghyeyeongnow/?idx=174630822&bmode=view",
@@ -213,6 +214,7 @@
   "news:장혜영조희대탄핵비판이유123내란비판과",
   "news:진보당손솔정의당장혜영에탄핵아니라면조희",
   "news:청년정치누구때문에망했다손쉬운비판넘어",
+  "news:페미논란장혜영마녀사냥도넘고있다정면비판",
   "news:평범함을위한투쟁누가할수있나요",
   "show:bbs:2026-09-17",
   "show:bbs:2026-11-05",
@@ -411,6 +413,7 @@
   "추석인사와생일축하",
   "출마자들은왜페미니스트정치학교를찾았나",
   "코이카지원받던몽골여성국회의원비율한국앞",
+  "페미논란장혜영마녀사냥도넘고있다정면비판",
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
@@ -1333,6 +1336,26 @@
    "date": "2026-12-31T19:45:21+09:00",
    "key": "show:hk:2026-12-31",
    "mid": 231
+  },
+  {
+   "at": "2027-01-01T03:26:19.406720+09:00",
+   "kind": "news",
+   "label": "일요시사",
+   "title": "‘페미 논란’ 장혜영 “마녀사냥 도 넘고 있다” 정면 비판",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWNhaVZkd1h0RktkWWwxdUVFZDk3VVVXTEpJUm5XQ3B0UHhtX1pjQ09CUDA1NHFoWkNMQkNoMEkzdERxTE1ZMTM5UXVIOFNzMDVpQldVMzFpcUdQTDZ0Z05pUFdHcUtnSjc3RUFXWGtOWll1Rnh0ZU9JZmNLa0lqbGstSjFUclEx?oc=5",
+   "date": "2026-12-31T16:55:29+09:00",
+   "key": "news:페미논란장혜영마녀사냥도넘고있다정면비판",
+   "mid": 232
+  },
+  {
+   "at": "2027-01-01T03:26:22.903620+09:00",
+   "kind": "home",
+   "label": "망원정x",
+   "title": "2026년 12월의 활동소식을 전해드립니다 ☃️",
+   "link": "https://mangwonjeongx.org/article/?idx=177518647&bmode=view",
+   "date": "2027-01-01T00:01:29+09:00",
+   "key": "home:https://mangwonjeongx.org/article/?idx=177518647&bmode=view",
+   "mid": 233
   }
  ],
  "tg_offset": 307482629,
