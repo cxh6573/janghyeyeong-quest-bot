@@ -158,6 +158,7 @@
   "link:yt:hRh3wh12IFY",
   "link:yt:hYcX8SnKO5o",
   "link:yt:hp2r6f5Z6sw",
+  "link:yt:jJExPYNKIHI",
   "link:yt:jQ-YN2Oh0g0",
   "link:yt:kMnaPQbA9c4",
   "link:yt:lB0Jbm-nAiY",
@@ -271,6 +272,7 @@
   "show:hk:2026-12-20",
   "show:hk:2026-12-31",
   "show:hk:2027-01-01",
+  "show:hk:2027-01-02",
   "show:jtbc:2026-09-22",
   "show:jtbc:2026-09-29",
   "show:sbs:2026-10-01",
@@ -421,16 +423,6 @@
   "평범함을위한투쟁누가할수있나요"
  ],
  "log": [
-  {
-   "at": "2026-11-03T16:54:30.791604+09:00",
-   "kind": "video",
-   "label": "장혜영 유튜브",
-   "title": "폐지 검토까지 나온 산후조리원 정책의 실제 숫자는? [한국어CC] 빅토크",
-   "link": "https://www.youtube.com/watch?v=_rYKTBbg26w",
-   "date": "2026-11-03T15:55:47+09:00",
-   "key": "video:yt:_rYKTBbg26w",
-   "mid": 130
-  },
   {
    "at": "2026-11-04T13:25:49.026413+09:00",
    "kind": "home",
@@ -1370,6 +1362,16 @@
    "date": "2027-01-01T18:00:14+09:00",
    "key": "show:hk:2027-01-01",
    "mid": 235
+  },
+  {
+   "at": "2027-01-02T17:59:17.634561+09:00",
+   "kind": "show",
+   "label": "한국일보 이슈전파사",
+   "title": "“쿠바 침공엔 왜 침묵?” 김어준 청년 적대시부터 노종면 ‘고법 판사 탄핵’까지... 대학생 긁고 민주당 발목 잡는 ‘겸공’ 설화 ㅣ 주말에 모아보는 이슈전파사",
+   "link": "https://www.youtube.com/watch?v=jJExPYNKIHI",
+   "date": "2027-01-02T15:00:05+09:00",
+   "key": "show:hk:2027-01-02",
+   "mid": 236
   }
  ],
  "tg_offset": 307482629,
